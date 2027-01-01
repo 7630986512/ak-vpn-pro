@@ -1,1 +1,94 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AK VPN PRO</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#07111f;
+ color:white;
+ text-align:center;
+}
+header{
+ padding:22px;
+ background:#0c1c30;
+ font-size:25px;
+ font-weight:bold;
+ color:#36d9ff;
+}
+main{padding:35px 18px}
+.globe{
+ font-size:90px;
+ margin:25px;
+}
+h1{color:#36d9ff}
+button{
+ padding:16px 35px;
+ border:0;
+ border-radius:30px;
+ background:#00c8ff;
+ color:#00111c;
+ font-size:18px;
+ font-weight:bold;
+ margin:12px;
+}
+select,input{
+ padding:13px;
+ border-radius:10px;
+ margin:10px;
+ width:85%;
+ max-width:300px;
+}
+.card{
+ background:#10243b;
+ margin:18px auto;
+ padding:22px;
+ border-radius:18px;
+ max-width:450px;
+}
+footer{padding:25px;color:#9bb4ca}
+</style>
+</head>
+<body>
+<header>🔒 AK VPN PRO</header>
+<main>
+<div class="globe">🌍</div>
+<h1>PRIVATE BROWSER</h1>
+<p>Your Privacy. Your Freedom.</p>
+<div class="card">
+<h2>VPN CONNECTION</h2>
+<p id="status">Server not connected</p>
+<select id="country">
+<option>India</option>
+<option>USA</option>
+<option>United Kingdom</option>
+<option>Germany</option>
+<option>Singapore</option>
+</select><br>
+<button onclick="alert('Real VPN server setup is required first.')">
+CONNECT VPN
+</button>
+</div>
+<div class="card">
+<h2>PRIVATE BROWSER</h2>
+<input id="url" placeholder="Enter website address">
+<button onclick="browse()">OPEN WEBSITE</button>
+</div>
+</main>
+<footer>AK VPN PRO © 2027</footer>
+<script>
+function browse(){
+ let u=document.getElementById('url').value.trim();
+ if(!u)return;
+ if(!/^https?:\/\//i.test(u))u='https://'+u;
+ window.open(u,'_blank');
+}
+</script>
+</body>
+</html>
+
